@@ -133,7 +133,7 @@ attraction from attract
 attractive from attract
 authenticity from authentic
 authorization from authorize
-authorize from authorise
+authorise from authorize
 availability from available
 available from avail
 awaken from awake
@@ -448,7 +448,7 @@ deduction from deduct
 deepen from deep
 deeply from deep
 defender from defend
-defense from defence
+defence from defense
 defensive from defense
 defiant from defy
 definitely from definite
@@ -694,7 +694,7 @@ fatal from fate
 fatality from fate
 fatty from fat
 faulty from fault
-favor from favour
+favour from favor
 favorable from favor
 fearful from fear
 fearless from fear
@@ -1191,7 +1191,6 @@ midday from day
 midnight from night
 midwife from mid
 mildly from mild
-mine from i
 miner from mine
 mining from miner
 minority from minor
@@ -2041,7 +2040,6 @@ vapor from vapour
 variable from vary
 variance from vary
 varied from vary
-vary from variable
 vastly from vast
 vet from veterinarian
 viewer from view
@@ -2134,7 +2132,6 @@ wretched from wretch
 writer from write
 writing from write
 written from write
-yesterday from yester
 yesterday from yester
 youngster from young
 youthful from youth

@@ -1,6 +1,6 @@
 able,disabled
 absence,absent
-use,abuse,usual
+use,usual
 draw,drawer
 access,accessory
 incidence,accident,incident
@@ -43,10 +43,8 @@ article,articulate
 descend,descent,transcend,ascend
 assume,assumption
 assure,ensure,insure
-attend,tend
 audience,audition
 authority,authorize
-available,avail
 award,reward
 aware,wary
 while,awhile
@@ -64,7 +62,7 @@ blood,bleed
 break,breach
 breath,breathe
 butter,butterfly
-cover,recover,covert
+cover,covert
 song,sing
 camp,campus
 volunteer,voluntary
@@ -120,7 +118,7 @@ deceive,deception
 decent,decency
 decide,decision,decisive
 decline,incline
-defense,defend,offend,fend,defence,offence
+defense,defend,offend,fend,offence
 different,difference,differ,indifferent,differentiate,defer
 submit,submission
 defy,defiance
@@ -166,7 +164,6 @@ explain,plane,plain
 explode,explosion
 famous,fame,infamous
 family,familiar
-favor,favour
 foundation,founded
 flash,flush
 fly,flight,flee
@@ -192,7 +189,6 @@ horrible,horror,horrific
 host,hospitality
 humble,humiliate,humility
 hydrogen,hydrate
-miner,mine
 imagine,image
 important,importance
 impression,impress
@@ -319,7 +315,7 @@ tuition,tutor
 urge,urgent
 vanity,vain
 valid,validate
-various,variety,variable,vary
+various,variety,vary
 vegetable,vegetation
 vicious,vice
 violence,violent

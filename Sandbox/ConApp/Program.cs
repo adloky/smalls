@@ -2793,9 +2793,9 @@ namespace ConApp {
 
 //            var f20kDic = loadDic("freq-20k");
 //            var subsDic = loadDic("freq-subs");
-            var mDic = loadDic("mnem-dic").Values.ToDictionary(x => x.key, x => x);
+            //var mDic = loadDic("mnem-dic").Values.ToDictionary(x => x.key, x => x);
             //var etymDic = File.ReadAllLines(findPath("mnem-etym")).Select(s => s.SplitT5(" ")).Where(x => x.Item2 == "rel").ToDictionary(x => x.Item1, x => x.Item3);
-            var etyms = File.ReadAllLines(findPath("mnem-etym")).Select(s => s.SplitT5(" ")).Where(x => x.Item2 == "rel").Select(x => (x.Item1, x.Item3)).ToList();
+            //var etyms = File.ReadAllLines(findPath("mnem-etym")).Select(s => s.SplitT5(" ")).Where(x => x.Item2 == "rel").Select(x => (x.Item1, x.Item3)).ToList();
             //var isSet = new HashSet<string>(mDic.Values.Select(x => x.key).Concat(etymDic.Keys).Concat(etymDic.Values));
             //var isSet = new HashSet<string>(f20kDic.Values.Select(x => x.key).Concat(subsDic.Values.Select(x => x.key).Concat(families.Keys)).Where(s => s.ToLower() == s && !s.Contains("-")));
 
@@ -2874,7 +2874,7 @@ namespace ConApp {
             //Console.WriteLine(wa); // эфрЕйд
             //Console.WriteLine(Aline.Compute(wa, "острейший"));
 
-            //var ssn = "Friends/S02"; for (var i = 16; i <= 24; i++) { Snapshots($"{ssn}/{ssn.Split('/')[1]}E{i:00}"); }
+            //var ssn = "Friends/S03"; for (var i = 1; i <= 25; i++) { Snapshots($"{ssn}/{ssn.Split('/')[1]}E{i:00}"); }
 
             //exportComics("003", 10);
 
@@ -2914,9 +2914,14 @@ namespace ConApp {
 
             srtLearn(@"d:\.temp\srt\all.srt");
             srtSplit(@"d:\.temp\srt\all.srt", "eng");
-            if (File.Exists(@"d:\.temp\srt\all-ru.srt"))
+            if (File.Exists(@"d:\.temp\srt\all-ru.srt")) {
+                if (srtHandle(@"d:\.temp\srt\all.srt").Count() != srtHandle(@"d:\.temp\srt\all-ru.srt").Count()) {
+                    Console.WriteLine("rus.srt count error!");
+                }
                 srtSplit(@"d:\.temp\srt\all-ru.srt", "rus");
-            */
+            }
+            */  
+            
 
             //geminiComicOcr(@"d:\.temp\comics-ocr\");
             //comicOcr(@"d:\.temp\comics-ocr\");

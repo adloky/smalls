@@ -78,6 +78,7 @@ textarea { resize: none; }
         <label><input class="show-grid-box    " type="checkbox"/><span class="icon"><img src="img/loomis/icon-grid.svg"/></span></label> &nbsp;
         <label><input class="show-picture-box " type="checkbox"/><span class="icon"><img src="img/loomis/icon-picture.svg"/></span></label> &nbsp;
         <label><input class="show-mod-box     " type="checkbox"/><span class="icon"><img src="img/loomis/icon-mod.svg"/></span></label> &nbsp;
+        <label><input class="show-guide-box   " type="checkbox"/><span class="icon"><img src="img/loomis/icon-guide.svg"/></span></label> &nbsp;
     </div>    
     <br/><button class="dialog-close">OK</button>
 
@@ -87,7 +88,7 @@ textarea { resize: none; }
 
 var loom = (function () {
     var loom = { pos: { x: 4, y: -4 }, SK: 100, scale: 1.0, grid: 150, url: null, canvas: null }; // "http://192.168.0.2/smalls/bins/uploads/e3bb9da9-1c80-457a-993c-449db2271182.jpg"
-    loom.show = { mod: true, picture: true, grid: false };
+    loom.show = { mod: true, picture: true, grid: false, guide: true };
     loom.mxy = loom.mz = [[1,0,0],[0,1,0],[0,0,1]];
     var os = [];
     var ps = [];
@@ -368,7 +369,6 @@ var loom = (function () {
         $(".picture-drag").css({ left: p1.sx, top: p1.sy
             , width: p2.sx - p1.sx, height: p2.sy - p1.sy });
         
-        
         for (var i = 0; i < 2; i++) {
             if (loom.show.grid) {
                 c.globalAlpha = 1;
@@ -422,6 +422,7 @@ var loom = (function () {
                 c.setLineDash([5, 3]);
             }
             
+            if (loom.show.guide)
             os.forEach(o => {
                 var t = o.ps[0].t;
                 switch (t) {
@@ -651,7 +652,15 @@ var acts = (function() {
         var c = JSON.parse(JSON.stringify(s, getCircularReplacer()));
         for (m in c) {
             if (!copyRe.test(m)) continue;
-            t[m] = c[m];
+            
+            if (typeof t[m] !== "object" || t[m] === null) {
+                t[m] = c[m];
+                continue;
+            }
+            
+            for (n in c[m]) {
+                t[m][n] = c[m][n];
+            }
         }
     }
     
@@ -675,8 +684,8 @@ var acts = (function() {
         var s = JSON.parse(x);
         var sh = s.shiftPs;
         var rot = s.rotatePs;
-        s.show.picture = true;
         copy(s, loom);
+        loom.show.picture = true;
         loom.shift(sh.p2);
         loom.rotate(rot.p2);
         
@@ -798,7 +807,7 @@ var acts = (function() {
         loom.show.grid = $(".grid-show-box")[0].checked;
         loom.grid = dialogGrid;
         loom.draw();
-        acts.save();
+        save();
     });
 
     bind(".grid-box", function(val) {
@@ -816,7 +825,7 @@ var acts = (function() {
         $(".show-grid-box").val(loom.show.grid + "");
     });
     
-    ["picture", "grid", "mod"].forEach(function(x) {
+    ["picture", "grid", "mod", "guide"].forEach(function(x) {
         bind(`.show-${x}-box`, function(val) {
             if (!val) return loom.show[x] + "";
             loom.show[x] = val == "true";
@@ -826,7 +835,7 @@ var acts = (function() {
     });    
     
     // ===
-
+    
     return acts;
 })();
 
