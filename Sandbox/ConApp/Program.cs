@@ -2789,22 +2789,52 @@ namespace ConApp {
 
         // ===MAIN
         static async Task Main(string[] args) {
-            // fra enm non grc ell
+            var f20kDic = loadDic("freq-20k");
+            var subsDic = loadDic("freq-subs");
+            var yaDic = loadDic("ya-dic");
+            subsDic.Values.Select((x, i) => (x: x, i: i+1)).ToList().ForEach(xi => { xi.x.rank = xi.i; xi.x.rankPad = 0; });
+            var dic = f20kDic.Values.Concat(subsDic.Values).GroupBy(x => x.key).Select(g => g.OrderBy(x => x.rank).First()).Where(x => x.key.Length > 1).ToDictionary(x => x.keyPos, x => x);
+            var w2Re = new Regex(@"^(in|on|by|go|up|no)$");
+            var keyDic = dic.Values.GroupBy(x => x.key).Select(g => g.OrderBy(x => x.rank).First()).ToDictionary(x => x.key, x => x.rank);
+            var rs = new List<DicItem>();
+            foreach (var di in dic.Values) {
+                if (di.rank < 1000 || di.rank > 25000) continue;
+                var key = di.key;
+                if (key.Length < 5) continue;
+                for (var i = 2; i <= key.Length - 2; i++) {
+                    var ks = new[] { di.key.Substring(0, i), di.key.Substring(i, key.Length - i) };
+                    var ksVal = $"{ks[0]} {ks[1]}";
+                    ks = ks.OrderBy(x => x.Length).ToArray();
+                    if (ks[0].Length == 2 && !w2Re.IsMatch(ks[0])) continue;
+                    if (!ks.All(k => keyDic.ContainsKey(k))) continue;
+                    di.rank = ks.Max(k => keyDic[k]);
+                    if (di.rank >= 7000) continue;
+                    if (yaDic.ContainsKey(di.keyPos)) di.vals = yaDic[di.keyPos].vals;
+                    di.vals.Insert(0, ksVal);
 
-//            var f20kDic = loadDic("freq-20k");
-//            var subsDic = loadDic("freq-subs");
+                    di.pron = null;
+                    rs.Add(di);
+                    break;
+                }
+            }
+
+            //rs.ForEach(Console.WriteLine);
+            File.WriteAllLines(@"d:/9.txt", rs.ToStringS());
+
+            //            var f20kDic = loadDic("freq-20k");
+            //            var subsDic = loadDic("freq-subs");
             //var mDic = loadDic("mnem-dic").Values.ToDictionary(x => x.key, x => x);
             //var etymDic = File.ReadAllLines(findPath("mnem-etym")).Select(s => s.SplitT5(" ")).Where(x => x.Item2 == "rel").ToDictionary(x => x.Item1, x => x.Item3);
             //var etyms = File.ReadAllLines(findPath("mnem-etym")).Select(s => s.SplitT5(" ")).Where(x => x.Item2 == "rel").Select(x => (x.Item1, x.Item3)).ToList();
             //var isSet = new HashSet<string>(mDic.Values.Select(x => x.key).Concat(etymDic.Keys).Concat(etymDic.Values));
             //var isSet = new HashSet<string>(f20kDic.Values.Select(x => x.key).Concat(subsDic.Values.Select(x => x.key).Concat(families.Keys)).Where(s => s.ToLower() == s && !s.Contains("-")));
 
-            
+
 
             //var rs = new List<string>();
 
-//            rs = mDic.Values.Select(x => x.key).Where(k => !etymDic.ContainsKey(k) && getDicVal(k, k, families) != k)
-//                .Select(x => $"{x} from {families[x]}").ToList();
+            //            rs = mDic.Values.Select(x => x.key).Where(k => !etymDic.ContainsKey(k) && getDicVal(k, k, families) != k)
+            //                .Select(x => $"{x} from {families[x]}").ToList();
 
             /*
             foreach (var s in fileReadLines(findPath("etymwn.txt"))) {
@@ -2884,20 +2914,11 @@ namespace ConApp {
             //genStories(@"d:/stories-0.txt", 3);
 
             //checkQuotes(@"d:\english-reader\reader-999-orig.txt");
-            /*
-            var adOpts = new AdaptEnglishOptions();
-            adOpts.check = (o, r) => {
-                var ds = r.Select(s => DicItem.Parse(s)).ToList();
-                ds.ForEach(d => { d.vals.Clear(); });
-                var os = string.Join("|", o);
-                var rs = string.Join("|", ds.Select(d => d.ToString()));
-                if (os != rs) throw new Exception();
-            };
 
-            //splitText(@"reader-999-orig.txt",500);
-            var q = "A list of English words is given in the format 'word [POS]'.  One, Two, or at most three, meanings of these word in Russian are required.\nPrint only the final list of meanings in the format: 'word {POS} meanings'. Preserve the word order and number. Do not add explanations, introductory phrases, or conclusions. ";
-            adaptEnglish(AdaptPoints.DeepSeek, @"reader-999-orig.txt", adOpts, q); // "Correct the errors in the text in English."
-            */
+            var adOpts = new AdaptEnglishOptions();
+            //splitText(@"reader-108-orig.txt");
+            //var q = "A list of English words is given in the format 'word [POS]'.  One, Two, or at most three, meanings of these word in Russian are required.\nPrint only the final list of meanings in the format: 'word {POS} meanings'. Preserve the word order and number. Do not add explanations, introductory phrases, or conclusions. ";
+            //adaptEnglish(AdaptPoints.DeepSeek, @"reader-108.txt", adOpts, 11000); // "Correct the errors in the text in English."
 
 
             //mdMonitor(); return; // mdPostCom
