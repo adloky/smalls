@@ -2796,9 +2796,27 @@ namespace ConApp {
             var dic = f20kDic.Values.Concat(subsDic.Values).GroupBy(x => x.key).Select(g => g.OrderBy(x => x.rank).First()).Where(x => x.key.Length > 1).ToDictionary(x => x.keyPos, x => x);
             var w2Re = new Regex(@"^(in|on|by|go|up|no)$");
             var keyDic = dic.Values.GroupBy(x => x.key).Select(g => g.OrderBy(x => x.rank).First()).ToDictionary(x => x.key, x => x.rank);
+            var hs = new HashSet<string>(File.ReadAllLines(@"d:/2.txt"));
+            var rs1 = new List<string>();
+            var rs2 = new List<string>();
+            
+            foreach (var s in File.ReadAllLines(@"d:/9-2.txt")) {
+                var di = DicItem.Parse(s);
+                if (hs.Contains(di.key)) {
+                    rs1.Add(s);
+                }
+                else {
+                    rs2.Add(s);
+                }
+            }
+
+            File.WriteAllLines(@"d:/9-3.txt", rs1);
+            //File.WriteAllLines(@"d:/9-2.txt", rs2);
+            
+            /*
             var rs = new List<DicItem>();
             foreach (var di in dic.Values) {
-                if (di.rank < 1000 || di.rank > 25000) continue;
+                if (di.rank < 1000 || di.rank > 30000) continue;
                 var key = di.key;
                 if (key.Length < 5) continue;
                 for (var i = 2; i <= key.Length - 2; i++) {
@@ -2818,8 +2836,8 @@ namespace ConApp {
                 }
             }
 
-            //rs.ForEach(Console.WriteLine);
             File.WriteAllLines(@"d:/9.txt", rs.ToStringS());
+            */
 
             //            var f20kDic = loadDic("freq-20k");
             //            var subsDic = loadDic("freq-subs");
@@ -2916,9 +2934,9 @@ namespace ConApp {
             //checkQuotes(@"d:\english-reader\reader-999-orig.txt");
 
             var adOpts = new AdaptEnglishOptions();
-            //splitText(@"reader-108-orig.txt");
+            //splitText(@"reader-999-orig.txt");
             //var q = "A list of English words is given in the format 'word [POS]'.  One, Two, or at most three, meanings of these word in Russian are required.\nPrint only the final list of meanings in the format: 'word {POS} meanings'. Preserve the word order and number. Do not add explanations, introductory phrases, or conclusions. ";
-            //adaptEnglish(AdaptPoints.DeepSeek, @"reader-108.txt", adOpts, 11000); // "Correct the errors in the text in English."
+            //adaptEnglish(AdaptPoints.DeepSeek, @"reader-999.txt", adOpts, 11000); // "Correct the errors in the text in English."
 
 
             //mdMonitor(); return; // mdPostCom
