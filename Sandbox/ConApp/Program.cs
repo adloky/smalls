@@ -924,7 +924,7 @@ namespace ConApp {
             { "JJS", "прилагательное" }, { "CC", "союз" }, { "DT", "определитель" },
             { "PDT", "определитель" }, { "WDT", "определитель" }, { "UH", "междометие" },
             { "MD", "глагол" }, { "VB", "глагол" }, { "VBD", "глагол" }, { "VBG", "глагол" },
-            { "VBN", "глагол" }, { "VBP", "глагол" }, { "VBZ", "глагол" }, { "RP", "прочее" },
+            { "VBN", "глагол" }, { "VBP", "глагол" }, { "VBZ", "глагол" }, { "RP", "предлог" },
             { "PRP", "местоимение" }, { "PRP$", "местоимение" }, { "WP", "местоимение" },
             { "WP$", "местоимение" }, { "IN", "предлог" }, { "POS", "прочее" }, { "EX", "прочее" }
         };
@@ -1724,7 +1724,7 @@ namespace ConApp {
             { "d", new [] { "d", "determiner", "определитель", "опред." } },
             { "t", new [] { "t", "particle", "частица", "частица" } },
             { "o", new [] { "o", "other", "прочее", "прочее" } },
-            { "s", new [] { "e", "name", "имя", "имя" } },
+            { "e", new [] { "e", "name", "имя", "имя" } },
         };
 
         static Dictionary<string, List<(string, string)>> _posNameSearch;
@@ -2789,134 +2789,46 @@ namespace ConApp {
 
         // ===MAIN
         static async Task Main(string[] args) {
-            var f20kDic = loadDic("freq-20k");
-            var subsDic = loadDic("freq-subs");
-            var yaDic = loadDic("ya-dic");
-            subsDic.Values.Select((x, i) => (x: x, i: i+1)).ToList().ForEach(xi => { xi.x.rank = xi.i; xi.x.rankPad = 0; });
-            var dic = f20kDic.Values.Concat(subsDic.Values).GroupBy(x => x.key).Select(g => g.OrderBy(x => x.rank).First()).Where(x => x.key.Length > 1).ToDictionary(x => x.keyPos, x => x);
-            var w2Re = new Regex(@"^(in|on|by|go|up|no)$");
-            var keyDic = dic.Values.GroupBy(x => x.key).Select(g => g.OrderBy(x => x.rank).First()).ToDictionary(x => x.key, x => x.rank);
-            var hs = new HashSet<string>(File.ReadAllLines(@"d:/2.txt"));
-            var rs1 = new List<string>();
-            var rs2 = new List<string>();
-            
-            foreach (var s in File.ReadAllLines(@"d:/9-2.txt")) {
-                var di = DicItem.Parse(s);
-                if (hs.Contains(di.key)) {
-                    rs1.Add(s);
-                }
-                else {
-                    rs2.Add(s);
-                }
-            }
+            using (var enumerator = File.ReadLines("d:/english/.db/open-sub.txt").GetEnumerator())
+            using (var writer = new StreamWriter("d:/english/.db/open-sub-pos.txt", append: true)) {
+                long sz = 0;
+                var buffer = new List<string>(5000);
 
-            File.WriteAllLines(@"d:/9-3.txt", rs1);
-            //File.WriteAllLines(@"d:/9-2.txt", rs2);
-            
-            /*
-            var rs = new List<DicItem>();
-            foreach (var di in dic.Values) {
-                if (di.rank < 1000 || di.rank > 30000) continue;
-                var key = di.key;
-                if (key.Length < 5) continue;
-                for (var i = 2; i <= key.Length - 2; i++) {
-                    var ks = new[] { di.key.Substring(0, i), di.key.Substring(i, key.Length - i) };
-                    var ksVal = $"{ks[0]} {ks[1]}";
-                    ks = ks.OrderBy(x => x.Length).ToArray();
-                    if (ks[0].Length == 2 && !w2Re.IsMatch(ks[0])) continue;
-                    if (!ks.All(k => keyDic.ContainsKey(k))) continue;
-                    di.rank = ks.Max(k => keyDic[k]);
-                    if (di.rank >= 7000) continue;
-                    if (yaDic.ContainsKey(di.keyPos)) di.vals = yaDic[di.keyPos].vals;
-                    di.vals.Insert(0, ksVal);
+                while (true) {
+                    buffer.Clear();
+                    while (buffer.Count < 5000 && enumerator.MoveNext()) {
+                        buffer.Add(enumerator.Current);
+                    }
 
-                    di.pron = null;
-                    rs.Add(di);
-                    break;
+                    if (buffer.Count == 0) break;
+
+                    var _s = string.Join("\r\n", buffer) + "\r\n";
+                    var s = getPos(_s)
+                        .Select(p => p.pos == null ? p.s : $"{{{p.s},{getPosName(p.pos, PosNameTypes.EnAbbr)}}}")
+                        .JoinStrings();
+
+                    writer.Write(s);
+                    sz += _s.Length;
+                    Console.WriteLine(sz);
                 }
             }
 
-            File.WriteAllLines(@"d:/9.txt", rs.ToStringS());
-            */
-
-            //            var f20kDic = loadDic("freq-20k");
-            //            var subsDic = loadDic("freq-subs");
-            //var mDic = loadDic("mnem-dic").Values.ToDictionary(x => x.key, x => x);
-            //var etymDic = File.ReadAllLines(findPath("mnem-etym")).Select(s => s.SplitT5(" ")).Where(x => x.Item2 == "rel").ToDictionary(x => x.Item1, x => x.Item3);
-            //var etyms = File.ReadAllLines(findPath("mnem-etym")).Select(s => s.SplitT5(" ")).Where(x => x.Item2 == "rel").Select(x => (x.Item1, x.Item3)).ToList();
-            //var isSet = new HashSet<string>(mDic.Values.Select(x => x.key).Concat(etymDic.Keys).Concat(etymDic.Values));
-            //var isSet = new HashSet<string>(f20kDic.Values.Select(x => x.key).Concat(subsDic.Values.Select(x => x.key).Concat(families.Keys)).Where(s => s.ToLower() == s && !s.Contains("-")));
-
-
-
-            //var rs = new List<string>();
-
-            //            rs = mDic.Values.Select(x => x.key).Where(k => !etymDic.ContainsKey(k) && getDicVal(k, k, families) != k)
-            //                .Select(x => $"{x} from {families[x]}").ToList();
-
             /*
-            foreach (var s in fileReadLines(findPath("etymwn.txt"))) {
-                var (a, bond, b, _, _) = s.SplitT5(" ");
-                //if (bond == "from") rs.Add(s);
-                if (bond != "rel") continue;
-
-                a = getDicVal(a, a, etymDic);
-                b = getDicVal(b, b, etymDic);
-
-                if (!isSet.Contains(a) || !isSet.Contains(b) || a == b) continue;
-
-                if (a.CompareTo(b) > 0) {
-                    var tmp = a; a = b; b = tmp;
+            var rs = new List<string>();
+            Enumerable.Range(30, 20).ToList().ForEach(i => {
+                var ss = File.ReadAllLines($"d:/Projects/smalls/conen/0{i}.txt");
+                var ss2 = new List<string>();
+                foreach (var s in ss) {
+                    if (s.Contains("{")) {
+                        rs.AddRange(ss2.OrderByDescending(x => x.Length).Take(5));
+                        ss2.Clear();
+                    }
+                    else {
+                        ss2.Add(s);
+                    }
                 }
-
-                rs.Add($"{a} rel {b}");
-            }
-            */
-
-            //rs = isSet.SelectMany(x => enumExceptions(() => Etym.getRoots(x))).Distinct().ToList();
-            //rs.Print();
-            /*
-            var w = "troublemaker";
-            rs = Etym.fromDic
-                //.Where(x => x.Key == w)
-                .Select(kv => (k: kv.Key, rs: Etym.getRoots(kv.Key)))
-                .Where(x => x.rs.Length == 2)
-                .OrderBy(x => x.k)
-                .Select(x => $"{x.k} < {(x.rs.Length != 2 || x.rs[0].Substring(0, 2) == x.k.Substring(0, 2) ? x.rs : new[] { x.rs[1], x.rs[0] }).JoinStrings(", ")}")
-                .ToList();
-            rs.Print();
-            */
-
-            //var path9 = pathEx(findPath("mnem-etym.txt"), "-9");
-            //File.WriteAllLines(path9, rs.Distinct().OrderBy(x => x));
-
-            /*
-            mDic.Values.GroupBy(d => d.key).Where(g => g.Count() > 1).ToList().ForEach(g => {
-                var ds = g.OrderByDescending(d => d.freqK).ToArray();
-                var vals = ds.Select((di, i) => $"({(i == 0 ? "" : di.pos + ", ")}{di.freqK:0.00000}) {di.vals[1]}").ToList();
-                ds[0].vals = new List<string> { $"{ds[0].freqK} [Fr]" };
-                ds[0].freqK = DicItem.freqKSum(ds.Select(d => d.freqK));
-                ds[0].vals.AddRange(vals);
-                ds.Skip(1).ToList().ForEach(d => mDic.Remove(d.keyPos));
             });
-
-            //File.WriteAllLines(pathEx(path, "-9"), mDic.Values.OrderByDescending(d => d.freqK).ToStringS());
-            */
-
-
-
-            //rs.Print();
-
-
-
-
-            /*
-            var ruDic = File.ReadAllLines(@"d:\Projects\smalls\pho-sim-ru.txt").Select(s => DicItem.Parse(s)).GroupBy(d => d.pron).ToDictionary(g => g.Key, g => g.Select(d => d.key));
-            var enDic = File.ReadAllLines(@"d:\Projects\smalls\bins\pron-ru.txt").Select(s => s.Split(' ')).ToDictionary(sp => sp[0], sp => pronSimplify(sp[1], true));
-            var wa = enDic["afraid"];
-            var rs = ruDic.Keys.Select(wb => (t: wb, sc: Aline.Compute(wa, wb))).OrderByDescending(x => x.sc).Take(10).SelectMany(x => ruDic[x.t]).ToList();
-            
-            rs.ForEach(Console.WriteLine);
+            File.WriteAllLines("d:/1.txt", rs.Random().SelectMany(s => s.Split(new [] { " | " }, ssop)).Select(x => $"{x}\r\n"));
             */
 
             //Console.WriteLine(wa); // эфрЕйд
@@ -2934,15 +2846,16 @@ namespace ConApp {
             //checkQuotes(@"d:\english-reader\reader-999-orig.txt");
 
             var adOpts = new AdaptEnglishOptions();
-            //splitText(@"reader-999-orig.txt");
+            //splitText(@"reader-112-orig.txt");
             //var q = "A list of English words is given in the format 'word [POS]'.  One, Two, or at most three, meanings of these word in Russian are required.\nPrint only the final list of meanings in the format: 'word {POS} meanings'. Preserve the word order and number. Do not add explanations, introductory phrases, or conclusions. ";
-            //adaptEnglish(AdaptPoints.DeepSeek, @"reader-999.txt", adOpts, 11000); // "Correct the errors in the text in English."
+            //adaptEnglish(AdaptPoints.DeepSeek, @"reader-112.txt", adOpts, 11000); // "Correct the errors in the text in English."
 
 
-            //mdMonitor(); return; // mdPostCom
+            //mdMonitor(); return; // mdPostCom //mdHandle("d:/english-reader/english-readers-112.md");
+
 
             //srtOcr(@"d:\.temp\simps-tor\1\*.mp4");
-            //serRename($"e:/videos/~tt/S05");
+            //serRename($"e:/videos/Emperor/S01");
             //distrVideos();
 
 
@@ -2959,8 +2872,8 @@ namespace ConApp {
                 }
                 srtSplit(@"d:\.temp\srt\all-ru.srt", "rus");
             }
-            */  
-            
+            */
+
 
             //geminiComicOcr(@"d:\.temp\comics-ocr\");
             //comicOcr(@"d:\.temp\comics-ocr\");

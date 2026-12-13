@@ -16,8 +16,8 @@ namespace Sandbox {
             var request = WebRequest.Create(url);
             request.Timeout = 200000;
             request.Method = "POST";
-            request.ContentType = "application/json";
-            s = $"{{\"model\":\"deepseek/deepseek-v3.2\",\"messages\":[{{\"role\":\"user\",\"content\":{s}}}]}}";
+            request.ContentType = "application/json"; // deepseek/deepseek-v3.2, deepseek/deepseek-chat
+            s = "{'model':'deepseek/deepseek-v4.1-flash-1017','messages':[{'role':'user','content':XXX}],'thinking':{'type':'disabled'},'reasoning':{'enabled':false,'effort':'none'}}".Replace("'", "\"").Replace("XXX", s);
             var data = Encoding.UTF8.GetBytes(s);
             request.ContentLength = data.Length;
             request.ContentType = "application/json";
