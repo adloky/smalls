@@ -482,7 +482,7 @@ namespace ConApp {
                     var key = x[0];
                     var fs = new List<string>();
                     _lemmaForms[key] = fs;
-                    foreach (var xx in x) {
+                    foreach (var xx in x.Skip(1)) {
                         _lemmas[xx] = key;
                         fs.Add(xx);
                     }
@@ -1000,12 +1000,16 @@ namespace ConApp {
             }
         }
 
-        static Dictionary<string, DicItem> loadDic(string path, bool low = false) {
+        static Dictionary<string, DicItem> loadDic(string path, bool low = false, bool dupli = false) {
             path = findPath(path, "txt");
 
-            return File.ReadAllLines(path).Where(x => DicItem.isValid(x))
-                .Select(x => { var di = DicItem.Parse(x); if (low) di.key = di.key.ToLower(); return (a: di.keyPos, b: di); })
-                .ToDictionary(x => x.a, x => x.b);
+            var r = new Dictionary<string, DicItem>();
+            File.ReadAllLines(path).Where(x => DicItem.isValid(x))
+                .Select(x => { var di = DicItem.Parse(x); if (low) di.key = di.key.ToLower(); return (a: di.keyPos, b: di); }).ToList().ForEach(x => {
+                    if (!dupli && r.ContainsKey(x.a)) throw new Exception($"Duplicate: {x.a}");
+                    r[x.a] = x.b;
+                });
+            return r;
         }
 
         static Regex twSpRe = new Regex(" +", RegexOptions.Compiled);
@@ -2786,31 +2790,38 @@ namespace ConApp {
         //File.ReadAllLines(@"d:\Projects\smalls\l-dic.txt").Where(x => DicItem.isValid(x)).Select(s => DicItem.Parse(s))
         //        .GroupBy(di => di.keyPos).Where(g => g.Count() > 1).Select(g => g.Key).ToList().ForEach(Console.WriteLine);
 
+        static Regex getlemmatizedRe = new Regex(@"([^ ]+) \{([^\}]+)\}");
+
+        static string getlemmatized(string s) {
+            s = s.ToLower();
+            var m = getlemmatizedRe.Match(s);
+            if (m.Groups[0].Length == 0) return s;
+
+            var w = m.Groups[1].Value;
+            var pos = getPosName(m.Groups[2].Value, PosNameTypes.EnAbbr);
+
+            if (!lemmas.ContainsKey(w)) return s;
+            if (pos == "d" || pos == "v" || pos == "n" && !w.EndsWith("ing") || pos == "j" && (w.EndsWith("er") || w.EndsWith("est"))) {
+                return $"{lemmas[w]} {{{m.Groups[2].Value}}}";
+            }
+
+            return s;
+        }
+
 
         // ===MAIN
         static async Task Main(string[] args) {
-            using (var enumerator = File.ReadLines("d:/english/.db/open-sub.txt").GetEnumerator())
-            using (var writer = new StreamWriter("d:/english/.db/open-sub-pos.txt", append: true)) {
-                long sz = 0;
-                var buffer = new List<string>(5000);
-
-                while (true) {
-                    buffer.Clear();
-                    while (buffer.Count < 5000 && enumerator.MoveNext()) {
-                        buffer.Add(enumerator.Current);
-                    }
-
-                    if (buffer.Count == 0) break;
-
-                    var _s = string.Join("\r\n", buffer) + "\r\n";
-                    var s = getPos(_s)
-                        .Select(p => p.pos == null ? p.s : $"{{{p.s},{getPosName(p.pos, PosNameTypes.EnAbbr)}}}")
-                        .JoinStrings();
-
-                    writer.Write(s);
-                    sz += _s.Length;
-                    Console.WriteLine(sz);
-                }
+            var d = loadDic("freq-20k", low: true);
+            loadDic("freq-20k-add", low: true, dupli: true).ToList().ForEach(x => d[x.Key] = x.Value);
+            var re = new Regex(@"[^\{]+|\{([^,]+),(.)\}");
+            var c0 = 0; var c1 = 0;
+            foreach (var s in File.ReadLines("d:/english/.db/open-sub-pos.txt")) {
+                var ss = re.Matches(s).Cast<Match>().Select(m => m.Value[0] != '{' ? m.Value : getlemmatized($"{m.Groups[1].Value} {{{getPosName(m.Groups[2].Value, PosNameTypes.RuFull)}}}"))
+                    .Where(x => x.Contains("{") && !d.ContainsKey(x)).ToArray();
+                if (ss.Length == 0) c1++;
+                c0++;
+                ss.Print();
+                Console.WriteLine(c1 * 100 / c0);
             }
 
             /*
