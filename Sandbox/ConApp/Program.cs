@@ -2811,18 +2811,6 @@ namespace ConApp {
 
         // ===MAIN
         static async Task Main(string[] args) {
-            var d = loadDic("freq-20k", low: true);
-            loadDic("freq-20k-add", low: true, dupli: true).ToList().ForEach(x => d[x.Key] = x.Value);
-            var re = new Regex(@"[^\{]+|\{([^,]+),(.)\}");
-            var c0 = 0; var c1 = 0;
-            foreach (var s in File.ReadLines("d:/english/.db/open-sub-pos.txt")) {
-                var ss = re.Matches(s).Cast<Match>().Select(m => m.Value[0] != '{' ? m.Value : getlemmatized($"{m.Groups[1].Value} {{{getPosName(m.Groups[2].Value, PosNameTypes.RuFull)}}}"))
-                    .Where(x => x.Contains("{") && !d.ContainsKey(x)).ToArray();
-                if (ss.Length == 0) c1++;
-                c0++;
-                ss.Print();
-                Console.WriteLine(c1 * 100 / c0);
-            }
 
             /*
             var rs = new List<string>();
@@ -2862,7 +2850,8 @@ namespace ConApp {
             //adaptEnglish(AdaptPoints.DeepSeek, @"reader-112.txt", adOpts, 11000); // "Correct the errors in the text in English."
 
 
-            //mdMonitor(); return; // mdPostCom //mdHandle("d:/english-reader/english-readers-112.md");
+            //mdMonitor(); return; // mdPostCom
+            mdHandle("d:/english-reader/english-readers-112.md");
 
 
             //srtOcr(@"d:\.temp\simps-tor\1\*.mp4");

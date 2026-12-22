@@ -189,403 +189,403 @@
 999 scare {глагол}
 
 === NAMES ===
-mr. {имя} 0499
-mr {имя} 0499
-dr. {имя} 0499
-sir {имя} 0499
-sir {существительное} 0499
-mrs. {имя} 0499
-john {имя} 0499
-jesus {имя} 0499
-jack {имя} 0499
-michael {имя} 0499
-sam {имя} 0499
-george {имя} 0499
-peter {имя} 0499
-charlie {имя} 0499
-frank {имя} 0499
-york {имя} 0499
-paul {имя} 0499
-tom {имя} 0499
-paris {имя} 0499
-harry {имя} 0499
-david {имя} 0499
-christ {имя} 0499
-mary {имя} 0499
-ben {имя} 0499
-mrs {имя} 0499
-mike {имя} 0499
-america {имя} 0499
-joe {имя} 0499
-james {имя} 0499
-richard {имя} 0499
-clark {имя} 0499
-sarah {имя} 0499
-jim {имя} 0499
-bob {имя} 0499
-chuck {имя} 0499
-bill {имя} 0499
-ted {имя} 0499
-alex {имя} 0499
-london {имя} 0499
-henry {имя} 0499
-max {имя} 0499
-dr {имя} 0499
-ray {имя} 0499
-charles {имя} 0499
-johnny {имя} 0499
-jimmy {имя} 0499
-roger {имя} 0499
-chris {имя} 0499
-martin {имя} 0499
-jerry {имя} 0499
-eric {имя} 0499
-daniel {имя} 0499
-billy {имя} 0499
-andy {имя} 0499
-nick {имя} 0499
-tony {имя} 0499
-danny {имя} 0499
-jane {имя} 0499
-ms. {имя} 0499
-eddie {имя} 0499
-brian {имя} 0499
-bobby {имя} 0499
-steve {имя} 0499
-sunday {имя} 0499
-dan {имя} 0499
-pete {имя} 0499
-don {имя} 0499
-anna {имя} 0499
-robert {имя} 0499
-thomas {имя} 0499
-saturday {имя} 0499
-friday {имя} 0499
-susan {имя} 0499
-jake {имя} 0499
-joey {имя} 0499
-amy {имя} 0499
-arthur {имя} 0499
-robin {имя} 0499
-france {имя} 0499
-william {имя} 0499
-rachel {имя} 0499
-walter {имя} 0499
-england {имя} 0499
-kim {имя} 0499
-donna {имя} 0499
-maria {имя} 0499
-kate {имя} 0499
-alice {имя} 0499
-ryan {имя} 0499
-jeff {имя} 0499
-alan {имя} 0499
-st. {имя} 0499
-doc {имя} 0499
-annie {имя} 0499
-madam {имя} 0499
-santa {имя} 0499
-san {имя} 0499
-lisa {имя} 0499
-monday {имя} 0499
-tommy {имя} 0499
-adam {имя} 0499
-simon {имя} 0499
-jenny {имя} 0499
-rome {имя} 0499
-scott {имя} 0499
-leo {имя} 0499
-matt {имя} 0499
-larry {имя} 0499
-smith {имя} 0499
-stan {имя} 0499
-ross {имя} 0499
-laura {имя} 0499
-dave {имя} 0499
-kevin {имя} 0499
-fred {имя} 0499
-rose {имя} 0499
-morgan {имя} 0499
-helen {имя} 0499
-grace {имя} 0499
-luke {имя} 0499
-howard {имя} 0499
-julie {имя} 0499
-lucy {имя} 0499
-emily {имя} 0499
-carl {имя} 0499
-victor {имя} 0499
-merry {имя} 0499
-jo {имя} 0499
-lois {имя} 0499
-phil {имя} 0499
-washington {имя} 0499
-roy {имя} 0499
-china {имя} 0499
-jones {имя} 0499
-bart {имя} 0499
-barry {имя} 0499
-marie {имя} 0499
-europe {имя} 0499
-marty {имя} 0499
-marshall {имя} 0499
-california {имя} 0499
-katie {имя} 0499
-lily {имя} 0499
-steven {имя} 0499
-kelly {имя} 0499
-stephen {имя} 0499
-jackson {имя} 0499
-chicago {имя} 0499
-julia {имя} 0499
-thursday {имя} 0499
-japan {имя} 0499
-casey {имя} 0499
-april {имя} 0499
-angela {имя} 0499
-tim {имя} 0499
-elizabeth {имя} 0499
-mexico {имя} 0499
-oliver {имя} 0499
-kyle {имя} 0499
-jason {имя} 0499
-louis {имя} 0499
-greg {имя} 0499
-martha {имя} 0499
-monica {имя} 0499
-italy {имя} 0499
-jackie {имя} 0499
-bravo {имя} 0499
-tuesday {имя} 0499
-karen {имя} 0499
-vegas {имя} 0499
-oscar {имя} 0499
-patrick {имя} 0499
-jan {имя} 0499
-ricky {имя} 0499
-toby {имя} 0499
-jamie {имя} 0499
-wilson {имя} 0499
-germany {имя} 0499
-linda {имя} 0499
-brad {имя} 0499
-tyler {имя} 0499
-sara {имя} 0499
-johnson {имя} 0499
-stanley {имя} 0499
-ron {имя} 0499
-betty {имя} 0499
-andrew {имя} 0499
-matthew {имя} 0499
-edward {имя} 0499
-africa {имя} 0499
-maggie {имя} 0499
-jonathan {имя} 0499
-duke {имя} 0499
-texas {имя} 0499
-barney {имя} 0499
-mars {имя} 0499
-anne {имя} 0499
-lucas {имя} 0499
-derek {имя} 0499
-jean {имя} 0499
-taylor {имя} 0499
-nathan {имя} 0499
-joseph {имя} 0499
-leonard {имя} 0499
-todd {имя} 0499
-claire {имя} 0499
-emma {имя} 0499
-jeez {имя} 0499
-sammy {имя} 0499
-ellie {имя} 0499
-wednesday {имя} 0499
-los {имя} 0499
-gary {имя} 0499
-vincent {имя} 0499
-alexander {имя} 0499
-jay {имя} 0499
-saint {имя} 0499
-ann {имя} 0499
-pam {имя} 0499
-homer {имя} 0499
-sophie {имя} 0499
-simpson {имя} 0499
-india {имя} 0499
-caroline {имя} 0499
-jen {имя} 0499
-been {имя} 0499
-earl {имя} 0499
-moscow {имя} 0499
-dennis {имя} 0499
-davis {имя} 0499
-margaret {имя} 0499
-barbara {имя} 0499
-grey {имя} 0499
-frankie {имя} 0499
-jordan {имя} 0499
-june {имя} 0499
-francis {имя} 0499
-gus {имя} 0499
-kitty {имя} 0499
-catherine {имя} 0499
-miles {имя} 0499
-julian {имя} 0499
-jeremy {имя} 0499
-kira {имя} 0499
-done {имя} 0499
-lou {имя} 0499
-gordon {имя} 0499
-kenny {имя} 0499
-adrian {имя} 0499
-miami {имя} 0499
-dick {имя} 0499
-bernard {имя} 0499
-parker {имя} 0499
-raymond {имя} 0499
-penny {имя} 0499
-terry {имя} 0499
-elena {имя} 0499
-rebecca {имя} 0499
-chandler {имя} 0499
-liz {имя} 0499
-lewis {имя} 0499
-cameron {имя} 0499
-owen {имя} 0499
-rick {имя} 0499
-russia {имя} 0499
-nancy {имя} 0499
-christine {имя} 0499
-karl {имя} 0499
-tokyo {имя} 0499
-williams {имя} 0499
-harris {имя} 0499
-randy {имя} 0499
-keith {имя} 0499
-angeles {имя} 0499
-hollywood {имя} 0499
-jacob {имя} 0499
-charlotte {имя} 0499
-spain {имя} 0499
-florida {имя} 0499
-bruce {имя} 0499
-ethan {имя} 0499
-eva {имя} 0499
-carol {имя} 0499
-gabriel {имя} 0499
-albert {имя} 0499
-boston {имя} 0499
-rita {имя} 0499
-ellen {имя} 0499
-september {имя} 0499
-jersey {имя} 0499
-sally {имя} 0499
-lloyd {имя} 0499
-harold {имя} 0499
-miller {имя} 0499
-mitchell {имя} 0499
-evan {имя} 0499
-justin {имя} 0499
-mickey {имя} 0499
-july {имя} 0499
-molly {имя} 0499
-logan {имя} 0499
-ralph {имя} 0499
-ken {имя} 0499
-ashley {имя} 0499
-nicole {имя} 0499
-teddy {имя} 0499
-willie {имя} 0499
-canada {имя} 0499
-october {имя} 0499
-marcus {имя} 0499
-berlin {имя} 0499
-hail {имя} 0499
-collins {имя} 0499
-russell {имя} 0499
-israel {имя} 0499
-jennifer {имя} 0499
-joan {имя} 0499
-janet {имя} 0499
-connor {имя} 0499
-sebastian {имя} 0499
-halloween {имя} 0499
-buffy {имя} 0499
-victoria {имя} 0499
-leslie {имя} 0499
-miranda {имя} 0499
-freddy {имя} 0499
-august {имя} 0499
-benjamin {имя} 0499
-kong {имя} 0499
-beth {имя} 0499
-tess {имя} 0499
-jeffrey {имя} 0499
-scotty {имя} 0499
-ronnie {имя} 0499
-dylan {имя} 0499
-allen {имя} 0499
-nelson {имя} 0499
-rosa {имя} 0499
-audrey {имя} 0499
-warren {имя} 0499
-georgia {имя} 0499
-anthony {имя} 0499
-jessica {имя} 0499
-virginia {имя} 0499
-samantha {имя} 0499
-doyle {имя} 0499
-sheldon {имя} 0499
-natalie {имя} 0499
-tracy {имя} 0499
-clara {имя} 0499
-antonio {имя} 0499
-tina {имя} 0499
-gwen {имя} 0499
-ireland {имя} 0499
-manhattan {имя} 0499
-louise {имя} 0499
-maurice {имя} 0499
-houston {имя} 0499
-olivia {имя} 0499
-brooklyn {имя} 0499
-dallas {имя} 0499
-vanessa {имя} 0499
-iraq {имя} 0499
-diego {имя} 0499
-phillip {имя} 0499
-potter {имя} 0499
-meg {имя} 0499
-brenda {имя} 0499
-kurt {имя} 0499
-sydney {имя} 0499
-amanda {имя} 0499
-benny {имя} 0499
-nora {имя} 0499
-december {имя} 0499
-mikey {имя} 0499
-l.a. {имя} 0499
-november {имя} 0499
-felix {имя} 0499
-spencer {имя} 0499
-willy {имя} 0499
-australia {имя} 0499
-troy {имя} 0499
-woody {имя} 0499
-allison {имя} 0499
-donald {имя} 0499
-erica {имя} 0499
-korea {имя} 0499
-polly {имя} 0499
-gloria {имя} 0499
-teresa {имя} 0499
-vietnam {имя} 0499
-january {имя} 0499
-elliot {имя} 0499
-sandra {имя} 0499
-detroit {имя} 0499
-oxford {имя} 0499
-cuba {имя} 0499
+1 mr. {имя} 0499
+1 mr {имя} 0499
+1 dr. {имя} 0499
+1 sir {имя} 0499
+1 sir {существительное} 0499
+1 mrs. {имя} 0499
+1 john {имя} 0499
+1 jesus {имя} 0499
+1 jack {имя} 0499
+1 michael {имя} 0499
+1 sam {имя} 0499
+1 george {имя} 0499
+1 peter {имя} 0499
+1 charlie {имя} 0499
+1 frank {имя} 0499
+1 york {имя} 0499
+1 paul {имя} 0499
+1 tom {имя} 0499
+1 paris {имя} 0499
+1 harry {имя} 0499
+1 david {имя} 0499
+1 christ {имя} 0499
+1 mary {имя} 0499
+1 ben {имя} 0499
+1 mrs {имя} 0499
+1 mike {имя} 0499
+1 america {имя} 0499
+1 joe {имя} 0499
+1 james {имя} 0499
+1 richard {имя} 0499
+1 clark {имя} 0499
+1 sarah {имя} 0499
+1 jim {имя} 0499
+1 bob {имя} 0499
+1 chuck {имя} 0499
+1 bill {имя} 0499
+1 ted {имя} 0499
+1 alex {имя} 0499
+1 london {имя} 0499
+1 henry {имя} 0499
+1 max {имя} 0499
+1 dr {имя} 0499
+1 ray {имя} 0499
+1 charles {имя} 0499
+1 johnny {имя} 0499
+1 jimmy {имя} 0499
+1 roger {имя} 0499
+1 chris {имя} 0499
+1 martin {имя} 0499
+1 jerry {имя} 0499
+1 eric {имя} 0499
+1 daniel {имя} 0499
+1 billy {имя} 0499
+1 andy {имя} 0499
+1 nick {имя} 0499
+1 tony {имя} 0499
+1 danny {имя} 0499
+1 jane {имя} 0499
+1 ms. {имя} 0499
+1 eddie {имя} 0499
+1 brian {имя} 0499
+1 bobby {имя} 0499
+1 steve {имя} 0499
+1 sunday {имя} 0499
+1 dan {имя} 0499
+1 pete {имя} 0499
+1 don {имя} 0499
+1 anna {имя} 0499
+1 robert {имя} 0499
+1 thomas {имя} 0499
+1 saturday {имя} 0499
+1 friday {имя} 0499
+1 susan {имя} 0499
+1 jake {имя} 0499
+1 joey {имя} 0499
+1 amy {имя} 0499
+1 arthur {имя} 0499
+1 robin {имя} 0499
+1 france {имя} 0499
+1 william {имя} 0499
+1 rachel {имя} 0499
+1 walter {имя} 0499
+1 england {имя} 0499
+1 kim {имя} 0499
+1 donna {имя} 0499
+1 maria {имя} 0499
+1 kate {имя} 0499
+1 alice {имя} 0499
+1 ryan {имя} 0499
+1 jeff {имя} 0499
+1 alan {имя} 0499
+1 st. {имя} 0499
+1 doc {имя} 0499
+1 annie {имя} 0499
+1 madam {имя} 0499
+1 santa {имя} 0499
+1 san {имя} 0499
+1 lisa {имя} 0499
+1 monday {имя} 0499
+1 tommy {имя} 0499
+1 adam {имя} 0499
+1 simon {имя} 0499
+1 jenny {имя} 0499
+1 rome {имя} 0499
+1 scott {имя} 0499
+1 leo {имя} 0499
+1 matt {имя} 0499
+1 larry {имя} 0499
+1 smith {имя} 0499
+1 stan {имя} 0499
+1 ross {имя} 0499
+1 laura {имя} 0499
+1 dave {имя} 0499
+1 kevin {имя} 0499
+1 fred {имя} 0499
+1 rose {имя} 0499
+1 morgan {имя} 0499
+1 helen {имя} 0499
+1 grace {имя} 0499
+1 luke {имя} 0499
+1 howard {имя} 0499
+1 julie {имя} 0499
+1 lucy {имя} 0499
+1 emily {имя} 0499
+1 carl {имя} 0499
+1 victor {имя} 0499
+1 merry {имя} 0499
+1 jo {имя} 0499
+1 lois {имя} 0499
+1 phil {имя} 0499
+1 washington {имя} 0499
+1 roy {имя} 0499
+1 china {имя} 0499
+1 jones {имя} 0499
+1 bart {имя} 0499
+1 barry {имя} 0499
+1 marie {имя} 0499
+1 europe {имя} 0499
+1 marty {имя} 0499
+1 marshall {имя} 0499
+1 california {имя} 0499
+1 katie {имя} 0499
+1 lily {имя} 0499
+1 steven {имя} 0499
+1 kelly {имя} 0499
+1 stephen {имя} 0499
+1 jackson {имя} 0499
+1 chicago {имя} 0499
+1 julia {имя} 0499
+1 thursday {имя} 0499
+1 japan {имя} 0499
+1 casey {имя} 0499
+1 april {имя} 0499
+1 angela {имя} 0499
+1 tim {имя} 0499
+1 elizabeth {имя} 0499
+1 mexico {имя} 0499
+1 oliver {имя} 0499
+1 kyle {имя} 0499
+1 jason {имя} 0499
+1 louis {имя} 0499
+1 greg {имя} 0499
+1 martha {имя} 0499
+1 monica {имя} 0499
+1 italy {имя} 0499
+1 jackie {имя} 0499
+1 bravo {имя} 0499
+1 tuesday {имя} 0499
+1 karen {имя} 0499
+1 vegas {имя} 0499
+1 oscar {имя} 0499
+1 patrick {имя} 0499
+1 jan {имя} 0499
+1 ricky {имя} 0499
+1 toby {имя} 0499
+1 jamie {имя} 0499
+1 wilson {имя} 0499
+1 germany {имя} 0499
+1 linda {имя} 0499
+1 brad {имя} 0499
+1 tyler {имя} 0499
+1 sara {имя} 0499
+1 johnson {имя} 0499
+1 stanley {имя} 0499
+1 ron {имя} 0499
+1 betty {имя} 0499
+1 andrew {имя} 0499
+1 matthew {имя} 0499
+1 edward {имя} 0499
+1 africa {имя} 0499
+1 maggie {имя} 0499
+1 jonathan {имя} 0499
+1 duke {имя} 0499
+1 texas {имя} 0499
+1 barney {имя} 0499
+1 mars {имя} 0499
+1 anne {имя} 0499
+1 lucas {имя} 0499
+1 derek {имя} 0499
+1 jean {имя} 0499
+1 taylor {имя} 0499
+1 nathan {имя} 0499
+1 joseph {имя} 0499
+1 leonard {имя} 0499
+1 todd {имя} 0499
+1 claire {имя} 0499
+1 emma {имя} 0499
+1 jeez {имя} 0499
+1 sammy {имя} 0499
+1 ellie {имя} 0499
+1 wednesday {имя} 0499
+1 los {имя} 0499
+1 gary {имя} 0499
+1 vincent {имя} 0499
+1 alexander {имя} 0499
+1 jay {имя} 0499
+1 saint {имя} 0499
+1 ann {имя} 0499
+1 pam {имя} 0499
+1 homer {имя} 0499
+1 sophie {имя} 0499
+1 simpson {имя} 0499
+1 india {имя} 0499
+1 caroline {имя} 0499
+1 jen {имя} 0499
+1 been {имя} 0499
+1 earl {имя} 0499
+1 moscow {имя} 0499
+1 dennis {имя} 0499
+1 davis {имя} 0499
+1 margaret {имя} 0499
+1 barbara {имя} 0499
+1 grey {имя} 0499
+1 frankie {имя} 0499
+1 jordan {имя} 0499
+1 june {имя} 0499
+1 francis {имя} 0499
+1 gus {имя} 0499
+1 kitty {имя} 0499
+1 catherine {имя} 0499
+1 miles {имя} 0499
+1 julian {имя} 0499
+1 jeremy {имя} 0499
+1 kira {имя} 0499
+1 done {имя} 0499
+1 lou {имя} 0499
+1 gordon {имя} 0499
+1 kenny {имя} 0499
+1 adrian {имя} 0499
+1 miami {имя} 0499
+1 dick {имя} 0499
+1 bernard {имя} 0499
+1 parker {имя} 0499
+1 raymond {имя} 0499
+1 penny {имя} 0499
+1 terry {имя} 0499
+1 elena {имя} 0499
+1 rebecca {имя} 0499
+1 chandler {имя} 0499
+1 liz {имя} 0499
+1 lewis {имя} 0499
+1 cameron {имя} 0499
+1 owen {имя} 0499
+1 rick {имя} 0499
+1 russia {имя} 0499
+1 nancy {имя} 0499
+1 christine {имя} 0499
+1 karl {имя} 0499
+1 tokyo {имя} 0499
+1 williams {имя} 0499
+1 harris {имя} 0499
+1 randy {имя} 0499
+1 keith {имя} 0499
+1 angeles {имя} 0499
+1 hollywood {имя} 0499
+1 jacob {имя} 0499
+1 charlotte {имя} 0499
+1 spain {имя} 0499
+1 florida {имя} 0499
+1 bruce {имя} 0499
+1 ethan {имя} 0499
+1 eva {имя} 0499
+1 carol {имя} 0499
+1 gabriel {имя} 0499
+1 albert {имя} 0499
+1 boston {имя} 0499
+1 rita {имя} 0499
+1 ellen {имя} 0499
+1 september {имя} 0499
+1 jersey {имя} 0499
+1 sally {имя} 0499
+1 lloyd {имя} 0499
+1 harold {имя} 0499
+1 miller {имя} 0499
+1 mitchell {имя} 0499
+1 evan {имя} 0499
+1 justin {имя} 0499
+1 mickey {имя} 0499
+1 july {имя} 0499
+1 molly {имя} 0499
+1 logan {имя} 0499
+1 ralph {имя} 0499
+1 ken {имя} 0499
+1 ashley {имя} 0499
+1 nicole {имя} 0499
+1 teddy {имя} 0499
+1 willie {имя} 0499
+1 canada {имя} 0499
+1 october {имя} 0499
+1 marcus {имя} 0499
+1 berlin {имя} 0499
+1 hail {имя} 0499
+1 collins {имя} 0499
+1 russell {имя} 0499
+1 israel {имя} 0499
+1 jennifer {имя} 0499
+1 joan {имя} 0499
+1 janet {имя} 0499
+1 connor {имя} 0499
+1 sebastian {имя} 0499
+1 halloween {имя} 0499
+1 buffy {имя} 0499
+1 victoria {имя} 0499
+1 leslie {имя} 0499
+1 miranda {имя} 0499
+1 freddy {имя} 0499
+1 august {имя} 0499
+1 benjamin {имя} 0499
+1 kong {имя} 0499
+1 beth {имя} 0499
+1 tess {имя} 0499
+1 jeffrey {имя} 0499
+1 scotty {имя} 0499
+1 ronnie {имя} 0499
+1 dylan {имя} 0499
+1 allen {имя} 0499
+1 nelson {имя} 0499
+1 rosa {имя} 0499
+1 audrey {имя} 0499
+1 warren {имя} 0499
+1 georgia {имя} 0499
+1 anthony {имя} 0499
+1 jessica {имя} 0499
+1 virginia {имя} 0499
+1 samantha {имя} 0499
+1 doyle {имя} 0499
+1 sheldon {имя} 0499
+1 natalie {имя} 0499
+1 tracy {имя} 0499
+1 clara {имя} 0499
+1 antonio {имя} 0499
+1 tina {имя} 0499
+1 gwen {имя} 0499
+1 ireland {имя} 0499
+1 manhattan {имя} 0499
+1 louise {имя} 0499
+1 maurice {имя} 0499
+1 houston {имя} 0499
+1 olivia {имя} 0499
+1 brooklyn {имя} 0499
+1 dallas {имя} 0499
+1 vanessa {имя} 0499
+1 iraq {имя} 0499
+1 diego {имя} 0499
+1 phillip {имя} 0499
+1 potter {имя} 0499
+1 meg {имя} 0499
+1 brenda {имя} 0499
+1 kurt {имя} 0499
+1 sydney {имя} 0499
+1 amanda {имя} 0499
+1 benny {имя} 0499
+1 nora {имя} 0499
+1 december {имя} 0499
+1 mikey {имя} 0499
+1 l.a. {имя} 0499
+1 november {имя} 0499
+1 felix {имя} 0499
+1 spencer {имя} 0499
+1 willy {имя} 0499
+1 australia {имя} 0499
+1 troy {имя} 0499
+1 woody {имя} 0499
+1 allison {имя} 0499
+1 donald {имя} 0499
+1 erica {имя} 0499
+1 korea {имя} 0499
+1 polly {имя} 0499
+1 gloria {имя} 0499
+1 teresa {имя} 0499
+1 vietnam {имя} 0499
+1 january {имя} 0499
+1 elliot {имя} 0499
+1 sandra {имя} 0499
+1 detroit {имя} 0499
+1 oxford {имя} 0499
+1 cuba {имя} 0499
 
 === CONSONANTS ===
 1 group {существительное}
