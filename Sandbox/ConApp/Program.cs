@@ -1856,7 +1856,7 @@ namespace ConApp {
                 if (_s == pre) {
                     sr = "";
                 }
-                if (pr == "") {
+                else if (pr == "") {
                     sr = s;
                 }
                 else {
@@ -1890,7 +1890,7 @@ namespace ConApp {
                                 checkCount++;
 
                                 var diff = s.Length == 0 ? 0 : Math.Abs(sr.Length - s.Length) * 100 / s.Length;
-                                if (freqOnly && s.Length > 300 && pause <= 15000 && diff > 10) {
+                                if (freqOnly && s.Length > 300 && diff > 10) {
                                     throw new Exception("diff");
                                 }
 
@@ -2845,13 +2845,13 @@ namespace ConApp {
             //checkQuotes(@"d:\english-reader\reader-999-orig.txt");
 
             var adOpts = new AdaptEnglishOptions();
-            //splitText(@"reader-112-orig.txt");
+            //splitText(@"reader-118-orig.txt");
             //var q = "A list of English words is given in the format 'word [POS]'.  One, Two, or at most three, meanings of these word in Russian are required.\nPrint only the final list of meanings in the format: 'word {POS} meanings'. Preserve the word order and number. Do not add explanations, introductory phrases, or conclusions. ";
-            //adaptEnglish(AdaptPoints.DeepSeek, @"reader-112.txt", adOpts, 11000); // "Correct the errors in the text in English."
+            adaptEnglish(AdaptPoints.DeepSeek, @"reader-118.txt", adOpts, 11000); // "Correct the errors in the text in English."
 
 
             //mdMonitor(); return; // mdPostCom
-            mdHandle("d:/english-reader/english-readers-112.md");
+            //mdHandle("d:/english-reader/english-readers-112.md");
 
 
             //srtOcr(@"d:\.temp\simps-tor\1\*.mp4");
